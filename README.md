@@ -21,6 +21,7 @@ Note: Most solutions contain only the function/method implementation required by
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/GnanaSathwik/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GnanaSathwik/Leet-Code/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/GnanaSathwik/Leet-Code/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -29,6 +30,7 @@ Note: Most solutions contain only the function/method implementation required by
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/GnanaSathwik/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 ## Stack
 |  |
@@ -64,6 +66,7 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GnanaSathwik/Leet-Code/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/GnanaSathwik/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/GnanaSathwik/Leet-Code/tree/master/0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
 ## Backtracking
@@ -99,4 +102,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/GnanaSathwik/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
