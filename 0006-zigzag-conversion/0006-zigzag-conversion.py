@@ -1,40 +1,19 @@
 class Solution(object):
     def convert(self, s, numRows):
-        if numRows == 1 or numRows >= len(s):
+        if numRows >= len(s) or numRows == 1:
             return s
 
-        arr = [[] for _ in range(numRows)]
-
         i = 0
-        j = 0
-        direction = "zig"
-
+        lst = ['']*numRows
+        d = 1
         for ch in s:
+            lst[i] += ch
+            i += d
+            if i == 0 or i == (numRows - 1):
+                d *= -1
+        
+        return ''.join(lst)
 
-            arr[i].append(ch)
-
-            if direction == "zig":
-                if i == numRows - 1:
-                    direction = "jag"
-                    i -= 1
-                    j += 1
-                else:
-                    i += 1
-
-            else:
-                if i == 0:
-                    direction = "zig"
-                    i += 1
-                else:
-                    i -= 1
-                    j += 1
-
-        result = ""
-
-        for row in arr:
-            result += "".join(row)
-
-        return result
 
         """
         :type s: str
