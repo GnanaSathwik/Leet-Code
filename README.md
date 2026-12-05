@@ -36,6 +36,7 @@ Note: Most solutions contain only the function/method implementation required by
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/GnanaSathwik/Leet-Code/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
@@ -74,6 +75,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/GnanaSathwik/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/GnanaSathwik/Leet-Code/tree/master/0020-valid-parentheses) |
 ## Backtracking
 |  |
 | ------- |
@@ -116,4 +118,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/GnanaSathwik/Leet-Code/tree/master/0014-longest-common-prefix) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/GnanaSathwik/Leet-Code/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
