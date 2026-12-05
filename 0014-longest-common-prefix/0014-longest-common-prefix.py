@@ -1,26 +1,15 @@
 class Solution(object):
     def longestCommonPrefix(self, strs):
-        short = min(strs, key = len)
-        min_len = len(short)
-        if min_len == 0:
-            return ""
-        
-        count = 0 
-
-        for i in range(min_len):
-            b = 0
-            for s in strs:
-                if(s[i] != short[i]):
-                    b = 1
-                    break
-                
-            if b:
+        r = ""
+        v = sorted(strs)
+        f = v[0]
+        l = v[-1]
+        for i in range(min(len(f), len(l))):
+            if (f[i] != l[i]):
                 break
-            count +=1
+            r+=f[i]
         
-        return short[0:count]
-                    
-        
+        return r
 
         
         """
