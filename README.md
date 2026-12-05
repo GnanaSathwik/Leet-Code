@@ -12,6 +12,7 @@ Note: Most solutions contain only the function/method implementation required by
 | ------- |
 | [0001-two-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/GnanaSathwik/Leet-Code/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/GnanaSathwik/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GnanaSathwik/Leet-Code/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -71,6 +72,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0006-zigzag-conversion](https://github.com/GnanaSathwik/Leet-Code/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/GnanaSathwik/Leet-Code/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/GnanaSathwik/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
 ## Backtracking
 |  |
@@ -110,4 +112,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/GnanaSathwik/Leet-Code/tree/master/0005-longest-palindromic-substring) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/GnanaSathwik/Leet-Code/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
