@@ -17,6 +17,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0016-3sum-closest](https://github.com/GnanaSathwik/Leet-Code/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/GnanaSathwik/Leet-Code/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/GnanaSathwik/Leet-Code/tree/master/0046-permutations) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
@@ -64,6 +65,7 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/GnanaSathwik/Leet-Code/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/GnanaSathwik/Leet-Code/tree/master/0035-search-insert-position) |
 ## Divide and Conquer
 |  |
 | ------- |
