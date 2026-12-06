@@ -1,13 +1,12 @@
 class Solution(object):
     def removeElement(self, nums, val):
-        n = nums.count(val)
-        if n==0:
-            return len(nums)
-        else:
-            for i in range(n):
-                nums.remove(val)
-            return len(nums)
-    
+        k = 0 
+        for i in nums:
+            if i != val:
+                nums[k] = i
+                k +=1
+        
+        return k
 
         """
         :type nums: List[int]
