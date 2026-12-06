@@ -20,6 +20,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0035-search-insert-position](https://github.com/GnanaSathwik/Leet-Code/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/GnanaSathwik/Leet-Code/tree/master/0046-permutations) |
+| [0066-plus-one](https://github.com/GnanaSathwik/Leet-Code/tree/master/0066-plus-one) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 ## Two Pointers
 |  |
@@ -104,6 +105,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/GnanaSathwik/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/GnanaSathwik/Leet-Code/tree/master/0060-permutation-sequence) |
+| [0066-plus-one](https://github.com/GnanaSathwik/Leet-Code/tree/master/0066-plus-one) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 ## Sorting
 |  |
