@@ -99,6 +99,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0007-reverse-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/GnanaSathwik/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/GnanaSathwik/Leet-Code/tree/master/0060-permutation-sequence) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 ## Sorting
@@ -142,4 +143,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/GnanaSathwik/Leet-Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/GnanaSathwik/Leet-Code/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
