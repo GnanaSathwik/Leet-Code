@@ -67,6 +67,7 @@ Note: Most solutions contain only the function/method implementation required by
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/GnanaSathwik/Leet-Code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/GnanaSathwik/Leet-Code/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/GnanaSathwik/Leet-Code/tree/master/0069-sqrtx) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -106,6 +107,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0029-divide-two-integers](https://github.com/GnanaSathwik/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/GnanaSathwik/Leet-Code/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/GnanaSathwik/Leet-Code/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/GnanaSathwik/Leet-Code/tree/master/0069-sqrtx) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 ## Sorting
 |  |
@@ -152,4 +154,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/GnanaSathwik/Leet-Code/tree/master/0029-divide-two-integers) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/GnanaSathwik/Leet-Code/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
