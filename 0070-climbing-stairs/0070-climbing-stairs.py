@@ -1,0 +1,17 @@
+class Solution(object):
+    def climbStairs(self, n):
+        if n == 1 or n == 2 or n == 0:
+            return n
+        else:
+            a = 1
+            b = 2
+            for i in range(3, n+1):
+                a , b = b, a+b
+            
+            return b
+
+        """
+        :type n: int
+        :rtype: int
+        """
+        
