@@ -40,6 +40,7 @@ Note: Most solutions contain only the function/method implementation required by
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/GnanaSathwik/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/GnanaSathwik/Leet-Code/tree/master/0070-climbing-stairs) |
 ## Stack
 |  |
 | ------- |
@@ -110,6 +111,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0060-permutation-sequence](https://github.com/GnanaSathwik/Leet-Code/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/GnanaSathwik/Leet-Code/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/GnanaSathwik/Leet-Code/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/GnanaSathwik/Leet-Code/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 ## Sorting
 |  |
@@ -161,4 +163,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/GnanaSathwik/Leet-Code/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/GnanaSathwik/Leet-Code/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
