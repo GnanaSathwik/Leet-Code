@@ -9,16 +9,13 @@ class Solution(object):
             return head
         
         p = head
-        q = p.next
         
-        while q != None:
-            if q.val == p.val:
-                p.next = q.next
-                q = p.next
+        
+        while p and p.next:
+            if p.val == p.next.val:
+                p.next = p.next.next
             else:
-                p = q
-                q = p.next
-            
+                p = p.next
         
         return head 
 
