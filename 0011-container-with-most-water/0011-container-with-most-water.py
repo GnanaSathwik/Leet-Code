@@ -4,7 +4,8 @@ class Solution(object):
         r = len(height) - 1
         maxi = 0
         while l < r:
-            maxi = max(maxi, self.area(l,r,height))
+            area = (r - l) * min(height[r], height[l])
+            maxi = max(maxi, area)
             if height[l] > height[r]: 
                 r -= 1 
             else: 
