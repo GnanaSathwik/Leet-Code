@@ -3,7 +3,8 @@ class Solution(object):
         l = 0 
         r = len(height) - 1
         maxi = 0
-        while l < r:
+        h = max(height)
+        while l < r and ((r - l) * h) > maxi:
             area = (r - l) * min(height[r], height[l])
             maxi = max(maxi, area)
             if height[l] > height[r]: 
@@ -13,9 +14,6 @@ class Solution(object):
         
         return maxi
 
-
-    def area(self, l,r,height) :
-        return ((r - l) * (min(height[r], height[l])))
         """
         :type height: List[int]
         :rtype: int
