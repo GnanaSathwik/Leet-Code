@@ -178,18 +178,22 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/GnanaSathwik/Leet-Code/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/GnanaSathwik/Leet-Code/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0112-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/GnanaSathwik/Leet-Code/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0112-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/GnanaSathwik/Leet-Code/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0112-path-sum) |
 ## Greedy
 |  |
 | ------- |
