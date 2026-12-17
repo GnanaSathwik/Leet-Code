@@ -40,6 +40,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/GnanaSathwik/Leet-Code/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -95,6 +96,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0020-valid-parentheses](https://github.com/GnanaSathwik/Leet-Code/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/GnanaSathwik/Leet-Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/GnanaSathwik/Leet-Code/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/GnanaSathwik/Leet-Code/tree/master/0125-valid-palindrome) |
 ## Backtracking
 |  |
 | ------- |
