@@ -25,6 +25,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
+| [1929-concatenation-of-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -200,4 +201,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0011-container-with-most-water) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
