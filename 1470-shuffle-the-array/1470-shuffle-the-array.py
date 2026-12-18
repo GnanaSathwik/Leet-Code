@@ -1,6 +1,11 @@
 class Solution(object):
     def shuffle(self, nums, n):
-        return [nums[j] for i in range(n) for j in (i,n+i)]
+        ans = []
+        for i in range(n):
+            ans.append(nums[i])
+            ans.append(nums[n+i])
+        
+        return ans
         """
         :type nums: List[int]
         :type n: int
