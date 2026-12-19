@@ -26,6 +26,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [0485-max-consecutive-ones](https://github.com/GnanaSathwik/Leet-Code/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
@@ -67,6 +68,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
+| [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 ## Linked List
 |  |
 | ------- |
@@ -131,6 +133,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0015-3sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GnanaSathwik/Leet-Code/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
+| [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 ## Sliding Window
 |  |
 | ------- |
@@ -171,6 +174,7 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/GnanaSathwik/Leet-Code/tree/master/0029-divide-two-integers) |
+| [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 ## Newton's Method
 |  |
 | ------- |
