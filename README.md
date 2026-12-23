@@ -22,6 +22,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0039-combination-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/GnanaSathwik/Leet-Code/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0047-permutations-ii) |
 | [0066-plus-one](https://github.com/GnanaSathwik/Leet-Code/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
@@ -111,6 +112,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0017-letter-combinations-of-a-phone-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/GnanaSathwik/Leet-Code/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0047-permutations-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -137,6 +139,7 @@ Note: Most solutions contain only the function/method implementation required by
 | ------- |
 | [0015-3sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GnanaSathwik/Leet-Code/tree/master/0016-3sum-closest) |
+| [0047-permutations-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 ## Sliding Window
