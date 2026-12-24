@@ -28,6 +28,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/GnanaSathwik/Leet-Code/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/GnanaSathwik/Leet-Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [0485-max-consecutive-ones](https://github.com/GnanaSathwik/Leet-Code/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
@@ -57,6 +58,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0070-climbing-stairs](https://github.com/GnanaSathwik/Leet-Code/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/GnanaSathwik/Leet-Code/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/GnanaSathwik/Leet-Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Stack
 |  |
 | ------- |
