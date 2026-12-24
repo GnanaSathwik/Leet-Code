@@ -27,6 +27,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/GnanaSathwik/Leet-Code/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0119-pascals-triangle-ii) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [0485-max-consecutive-ones](https://github.com/GnanaSathwik/Leet-Code/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
@@ -55,6 +56,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/GnanaSathwik/Leet-Code/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/GnanaSathwik/Leet-Code/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0119-pascals-triangle-ii) |
 ## Stack
 |  |
 | ------- |
