@@ -30,6 +30,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0119-pascals-triangle-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GnanaSathwik/Leet-Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
+| [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/GnanaSathwik/Leet-Code/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/1470-shuffle-the-array) |
@@ -76,6 +77,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
+| [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 ## Linked List
 |  |
@@ -96,6 +98,7 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/GnanaSathwik/Leet-Code/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
 ## String
 |  |
 | ------- |
@@ -147,6 +150,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0016-3sum-closest](https://github.com/GnanaSathwik/Leet-Code/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
 ## Sliding Window
 |  |
@@ -226,4 +230,12 @@ Note: Most solutions contain only the function/method implementation required by
 | ------- |
 | [0043-multiply-strings](https://github.com/GnanaSathwik/Leet-Code/tree/master/0043-multiply-strings) |
 | [1929-concatenation-of-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/1929-concatenation-of-array) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
