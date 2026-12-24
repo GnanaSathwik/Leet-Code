@@ -3,12 +3,13 @@ class Solution(object):
 
         maxi = 0
         mini = prices[0]
-        for i in range(1,len(prices)):
-            maxi = max(maxi, prices[i] - mini)
-            mini = min(mini,prices[i])           
+        for i in prices:
+            if i<mini:
+                mini = i
+            elif i - mini > maxi:
+                maxi = i- mini
         
         return maxi 
-
 
             
         """
