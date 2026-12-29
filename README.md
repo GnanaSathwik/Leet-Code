@@ -120,6 +120,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0043-multiply-strings](https://github.com/GnanaSathwik/Leet-Code/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/GnanaSathwik/Leet-Code/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/GnanaSathwik/Leet-Code/tree/master/0125-valid-palindrome) |
+| [0168-excel-sheet-column-title](https://github.com/GnanaSathwik/Leet-Code/tree/master/0168-excel-sheet-column-title) |
 ## Backtracking
 |  |
 | ------- |
@@ -151,6 +152,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0069-sqrtx](https://github.com/GnanaSathwik/Leet-Code/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/GnanaSathwik/Leet-Code/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
+| [0168-excel-sheet-column-title](https://github.com/GnanaSathwik/Leet-Code/tree/master/0168-excel-sheet-column-title) |
 ## Sorting
 |  |
 | ------- |
