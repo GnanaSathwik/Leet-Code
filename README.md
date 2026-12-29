@@ -19,6 +19,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0026-remove-duplicates-from-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/GnanaSathwik/Leet-Code/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/GnanaSathwik/Leet-Code/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/GnanaSathwik/Leet-Code/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/GnanaSathwik/Leet-Code/tree/master/0046-permutations) |
@@ -76,6 +77,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0003-longest-substring-without-repeating-characters](https://github.com/GnanaSathwik/Leet-Code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/GnanaSathwik/Leet-Code/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0036-valid-sudoku](https://github.com/GnanaSathwik/Leet-Code/tree/master/0036-valid-sudoku) |
 | [0149-max-points-on-a-line](https://github.com/GnanaSathwik/Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/GnanaSathwik/Leet-Code/tree/master/0645-set-mismatch) |
@@ -240,4 +242,8 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/GnanaSathwik/Leet-Code/tree/master/0169-majority-element) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/GnanaSathwik/Leet-Code/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
