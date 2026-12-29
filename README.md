@@ -24,6 +24,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0042-trapping-rain-water](https://github.com/GnanaSathwik/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/GnanaSathwik/Leet-Code/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/GnanaSathwik/Leet-Code/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/GnanaSathwik/Leet-Code/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GnanaSathwik/Leet-Code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/GnanaSathwik/Leet-Code/tree/master/0088-merge-sorted-array) |
@@ -141,6 +142,7 @@ Note: Most solutions contain only the function/method implementation required by
 | [0013-roman-to-integer](https://github.com/GnanaSathwik/Leet-Code/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/GnanaSathwik/Leet-Code/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/GnanaSathwik/Leet-Code/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/GnanaSathwik/Leet-Code/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/GnanaSathwik/Leet-Code/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/GnanaSathwik/Leet-Code/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/GnanaSathwik/Leet-Code/tree/master/0066-plus-one) |
@@ -246,4 +248,5 @@ Note: Most solutions contain only the function/method implementation required by
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/GnanaSathwik/Leet-Code/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/GnanaSathwik/Leet-Code/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
